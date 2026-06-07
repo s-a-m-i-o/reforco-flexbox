@@ -7,3 +7,51 @@
 body {
     background-color: rgb(194, 191, 191);
 }
+
+section {
+    width: 100%;
+    height:11200px;
+    display: flex;
+    align-items: start;
+}
+
+.relativo {
+    position: relative;
+    width: 700px;
+    height: 700px;
+    background-color: blue;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.absoluto {
+    position: absolute;
+    background-color: red;
+    width: 100px;
+    height: 100px;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    z-index: 1;
+    border-radius: 50px;
+    t
+}
+
+.fixo {
+    position: fixed;
+    background-color: green;
+    width: 200px;
+    height: 200px;
+    top: 0;
+    right: 0;
+}
+
+.gruda {
+    position: sticky;
+    background-color: yellow;
+    width: 200px;
+    height: 200px;
+    top: 0;
+}
