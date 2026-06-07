@@ -1,0 +1,65 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: black;
+    color: white;
+}
+
+.conteudo {
+    display: flex;
+    margin-bottom: 30px;
+}
+
+.conteudo .item1 {
+    background-color: red;
+    flex: 1 1 100px;
+    height: 100px;
+    
+}
+.conteudo .item2 {
+    background-color: green;
+    flex: 1 1 300px;
+    height: 100px;
+}
+.conteudo .item3 {
+    background-color: blue;
+    flex: 1 1 100px;
+    height: 100px;
+    
+}
+
+.conteudo2 {
+    display: flex;
+    align-items: flex-start;
+    height: 500px;
+}
+
+.conteudo2 .item1 {
+    background-color: red;
+    width: 100px;
+    height: 100px;
+    border-radius: 50px;
+    
+}
+.conteudo2 .item2 {
+    background-color: green;
+    width: 100px;
+    height: 100px;
+    border-radius: 50px;
+    align-self: flex-end;
+}
+.conteudo2 .item3 {
+    background-color: blue;
+    width: 100px;
+    height: 100px;
+    border-radius: 50px;
+    
+}
+
+.conteudo2 .item1 { order: 3; }
+.conteudo2 .item2 { order: 1; }
+.conteudo2 .item3 { order: 2; }
